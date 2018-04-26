@@ -8,6 +8,8 @@ Currently supports Window 64-bit systems and linux ubuntu 64-bit systems.
 Communication between nodes uses protobuf, zeromq, but communication with clients uses Socket TCP.
 Database currently only supports mysql.
 
-The server architecture can look at some of the files in the doc directory. The current documentation is quite simple, mainly because the author is too lazy. Interested friends can contact me:
+The server architecture can look at some of the files in the doc directory. The current documentation is quite simple, mainly because the author is too lazy. Of course, follow-up will continue to complete the document and continue to improve the project.
+
+Interested friends can contact me:
 Email: xqx83@hotmail.com
 Tencent QQ: 183708457
